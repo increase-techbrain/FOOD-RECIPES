@@ -33,37 +33,37 @@ import RecipieCard from "../Component/RecipieCard";
         {
             title: "Chicken Pan Pizza",
             image: "/image/img_7.jpg",
-            authorImg: "/cheifs/top4.jpg",
+            authorImg: "/cheifs/top6.jpg",
         }, 
         {
             title: "Spaghetti and Meatballs",
             image: "/image/img_4.jpg",
-            authorImg: "/cheifs/top4.jpg",
+            authorImg: "/cheifs/top2.jpg",
         },
         {
             title: "American Cheese Burger",
            image: "/image/img_8.jpg",
-            authorImg: "/cheifs/top4.jpg",
+            authorImg: "/cheifs/top1.jpg",
         },
         {
             title: "Mutton Biriyani",
             image: "/image/img_6.jpg",
-            authorImg: "/cheifs/top4.jpeg",
+            authorImg: "/cheifs/top4.jpg",
         },
         {
             title: "Japanese Sushi",
             image: "/image/img_6.jpg",
-            authorImg: "/cheifs/top4.jpg",
+            authorImg: "/cheifs/top3.jpg",
         },
         {
             title: "American Cheese Burger",
             image: "/image/img_10.jpg",
-            authorImg: "/cheifs/top4.jpg",
+            authorImg: "/cheifs/top1.jpg",
         },
         {
             title: "Mutton Biriyani",
            image: "/image/img_9.jpg",
-            authorImg: "/cheifs/top4.jpg",
+            authorImg: "/cheifs/top6.jpg",
         }
     ].sort(() => Math.random() - 0.5)
 
