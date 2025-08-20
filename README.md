@@ -1,0 +1,1 @@
+Increalicious Food Hub is more than just a place to eat—it’s where flavors tell stories, meals create memories, and every bite is made with passion, care, and love. We serve joy fresh every day, bringing happiness to your table.
